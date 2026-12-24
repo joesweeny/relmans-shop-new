@@ -42,7 +42,7 @@ const CheckoutDate = (props) => {
 
   const dates = (date) => {
     const day = date.getDay();
-    return false; // All days closed
+    return day === 2 || day === 3 || day === 4; // Only open Tuesdays (2), Wednesdays (3) and Thursdays (4)
   };
 
   const minDate = new Date(Date.now() + 3600 * 1000 * 24).setHours(11, 0, 0);
